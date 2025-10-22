@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Express App - Static Page</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 2rem;
+      line-height: 1.6;
+      color: #333;
+    }
+
+    h1 {
+      color: #2563eb;
+      text-align: center;
+    }
+
+    .container {
+      background: #f8fafc;
+      padding: 2rem;
+      border-radius: 8px;
+      border: 1px solid #e2e8f0;
+    }
+
+    .highlight {
+      background: #dbeafe;
+      padding: 0.5rem;
+      border-radius: 4px;
+      display: inline-block;
+      margin: 0.5rem 0;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <h1>Welcome to Express App</h1>
+    <p>This is a static HTML page served from the <span class="highlight">/some-route</span> endpoint.</p>
+    <p>The file is located in the <strong>static</strong> folder and is being served by Express.js.</p>
+    <p>Current time: <span id="current-time"></span></p>
+  </div>
+
+  <script>
+    // Add some interactivity
+    document.getElementById('current-time').textContent = new Date().toLocaleString();
+  </script>
+</body>
+
+</html>

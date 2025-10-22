@@ -1,0 +1,109 @@
+@import "tailwindcss";
+@plugin "daisyui" {
+  themes: light --default;
+};
+
+@theme {
+  /* Custom Colors - Identity & Brand */
+  --color-primary: #D0432D;
+  
+  /* Pokémon Type Colors */
+  --color-bug: #A7B723;
+  --color-dark: #75574C;
+  --color-dragon: #7037FF;
+  --color-electric: #F9CF30;
+  --color-fairy: #E69EAC;
+  --color-fighting: #C12239;
+  --color-fire: #F57D31;
+  --color-flying: #A891EC;
+  --color-ghost: #70559B;
+  --color-normal: #AAA67F;
+  --color-grass: #74CB48;
+  --color-ground: #DEC16B;
+  --color-ice: #9AD6DF;
+  --color-poison: #A43E9E;
+  --color-psychic: #FB5584;
+  --color-rock: #B69E31;
+  --color-steel: #B7B9D0;
+  --color-water: #6493EB;
+  
+  /* Custom Grayscale */
+  --color-gray-900: #212121;
+  --color-gray-600: #666666;
+  --color-gray-300: #E5E5E5;
+  --color-gray-100: #F5F5F5;
+  --color-white: #FFFFFF;
+  
+  /* Typography Scale */
+  --font-size-header-1: 2rem;        /* 32px equivalent */
+  --font-size-header-2: 1.5rem;      /* 24px equivalent */
+  --font-size-header-3: 1.25rem;     /* 20px equivalent */
+  --font-size-header-4: 1.125rem;    /* 18px equivalent */
+  --font-size-body-1: 1rem;          /* 16px equivalent */
+  --font-size-body-2: 0.875rem;      /* 14px equivalent */
+  --font-size-body-3: 0.75rem;       /* 12px equivalent */
+  --font-size-caption: 0.625rem;     /* 10px equivalent */
+  
+  /* Font Weights */
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-bold: 700;
+  
+  /* Custom Shadows - Elevation */
+  --shadow-2dp: 0 2px 4px rgba(0, 0, 0, 0.1), 0 1px 2px rgba(0, 0, 0, 0.06);
+  --shadow-6dp: 0 6px 12px rgba(0, 0, 0, 0.15), 0 2px 4px rgba(0, 0, 0, 0.1);
+  --shadow-inner-3dp: inset 0 2px 4px rgba(0, 0, 0, 0.1);
+  
+}
+
+/* Custom Utility Classes */
+@layer utilities {
+  /* Typography Utilities */
+  .text-headline {
+    font-size: var(--font-size-headline);
+    line-height: var(--line-height-headline);
+    font-weight: var(--font-weight-bold);
+  }
+  
+  .text-subtitle-1 {
+    font-size: var(--font-size-subtitle-1);
+    line-height: var(--line-height-subtitle-1);
+    font-weight: var(--font-weight-bold);
+  }
+  
+  .text-subtitle-2 {
+    font-size: var(--font-size-subtitle-2);
+    line-height: var(--line-height-subtitle-2);
+    font-weight: var(--font-weight-bold);
+  }
+  
+  .text-subtitle-3 {
+    font-size: var(--font-size-subtitle-3);
+    line-height: var(--line-height-subtitle-3);
+    font-weight: var(--font-weight-bold);
+  }
+  
+  .text-body-1 {
+    font-size: var(--font-size-body-1);
+    line-height: var(--line-height-body-1);
+    font-weight: var(--font-weight-regular);
+  }
+  
+  .text-body-2 {
+    font-size: var(--font-size-body-2);
+    line-height: var(--line-height-body-2);
+    font-weight: var(--font-weight-regular);
+  }
+  
+  .text-body-3 {
+    font-size: var(--font-size-body-3);
+    line-height: var(--line-height-body-3);
+    font-weight: var(--font-weight-regular);
+  }
+  
+  .text-caption {
+    font-size: var(--font-size-caption);
+    line-height: var(--line-height-caption);
+    font-weight: var(--font-weight-regular);
+  }
+}
